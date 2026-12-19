@@ -1,0 +1,5 @@
+design,sites,cases,finite,open_safe,unpowered,intact_pick,worst_at_intact_pick_ohm,robust_pick,robust_margin_ohm,pairs,reversals
+jpeg,66,50754,50754,0,0,u065,40.829496,u065,40.829496,2145,30
+tinyrocket,46,27922,25833,1813,276,u007,inf,u007,inf,1035,55
+swerv,153,270045,132508,137537,0,u000,409.36113,u015,inf,11628,200
+tpu,66,53526,11400,42126,0,u000,722.84399,u011,inf,2145,22
